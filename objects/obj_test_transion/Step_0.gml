@@ -1,0 +1,1 @@
+if (key_pressed(KEY.CONFIRM)) trans_start(room);

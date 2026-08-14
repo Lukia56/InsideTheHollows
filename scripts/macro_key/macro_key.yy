@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"macro_key",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"macro_key",
+  "parent":{
+    "name":"Macro",
+    "path":"folders/スクリプト/Macro.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

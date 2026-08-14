@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"key_init",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"key_init",
+  "parent":{
+    "name":"Key",
+    "path":"folders/スクリプト/Key.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

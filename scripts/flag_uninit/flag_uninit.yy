@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"flag_uninit",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"flag_uninit",
+  "parent":{
+    "name":"Flag",
+    "path":"folders/スクリプト/Flag.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

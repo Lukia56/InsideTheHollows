@@ -1,0 +1,1 @@
+x = lerp(x, 170 + 100 * obj_stage_selection.choice, 0.1);

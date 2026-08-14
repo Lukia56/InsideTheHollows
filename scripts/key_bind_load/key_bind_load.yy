@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"key_bind_load",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"key_bind_load",
+  "parent":{
+    "name":"Key",
+    "path":"folders/スクリプト/Key.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

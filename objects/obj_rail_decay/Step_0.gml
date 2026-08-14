@@ -1,0 +1,1 @@
+if (place_meeting(x, y - 5, obj_cart)) instance_destroy();

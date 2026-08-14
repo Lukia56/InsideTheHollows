@@ -1,0 +1,1 @@
+text_writing(60, 60, 0, "test.effect");

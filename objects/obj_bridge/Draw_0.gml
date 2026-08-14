@@ -1,0 +1,1 @@
+draw_sprite_part_ext(sprite, 0, 0, 0, 20, 20, x + 20, y, image_xscale, 1, c_white, 1);

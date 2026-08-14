@@ -1,0 +1,13 @@
+function key_bind_reset_gp(){
+	flag_set(FLAG_TYPE.SETTINGS, FLAG_SETTINGS.UP_GP, gp_padu);
+	flag_set(FLAG_TYPE.SETTINGS, FLAG_SETTINGS.DOWN_GP, gp_padd);
+	flag_set(FLAG_TYPE.SETTINGS, FLAG_SETTINGS.RIGHT_GP, gp_padr);
+	flag_set(FLAG_TYPE.SETTINGS, FLAG_SETTINGS.LEFT_GP, gp_padl);
+	flag_set(FLAG_TYPE.SETTINGS, FLAG_SETTINGS.CONFIRM_GP, gp_face2);
+	flag_set(FLAG_TYPE.SETTINGS, FLAG_SETTINGS.CANCEL_GP, gp_face1);
+	flag_set(FLAG_TYPE.SETTINGS, FLAG_SETTINGS.PAUSE_GP, gp_start);
+	flag_set(FLAG_TYPE.SETTINGS, FLAG_SETTINGS.JUMP_GP, gp_face1);
+	flag_set(FLAG_TYPE.SETTINGS, FLAG_SETTINGS.GRAPPLE_GP, gp_face2);
+	
+	key_bind_load();
+}

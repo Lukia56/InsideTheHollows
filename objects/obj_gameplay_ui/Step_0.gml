@@ -1,0 +1,1 @@
+if !(instance_exists(obj_goal_controller)) flag_set(FLAG_TYPE.TEMP, FLAG_TEMP.TIME, flag_get(FLAG_TYPE.TEMP, FLAG_TEMP.TIME) + 1);

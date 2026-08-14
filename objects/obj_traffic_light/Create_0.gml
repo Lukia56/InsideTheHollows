@@ -1,0 +1,1 @@
+inst_lever = instance_nearest(x, y, obj_trigger_lever_rail);

@@ -1,0 +1,14 @@
+txt_diary.x = x - 150;
+txt_diary.y = y - 150;
+txt_result.x = x + 90;
+txt_result.y = y - 80;
+txt_death.x = x + 70;
+txt_death.y = y - 50;
+txt_collectable.x = x + 70;
+txt_collectable.y = y - 30;
+txt_time.x = x + 70;
+txt_time.y = y - 10;
+txt_score.x = x + 70;
+txt_score.y = y + 20;
+txt_back.x = x + 100;
+txt_back.y = y + 120;

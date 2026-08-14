@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"key_uninit",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"key_uninit",
+  "parent":{
+    "name":"Key",
+    "path":"folders/スクリプト/Key.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

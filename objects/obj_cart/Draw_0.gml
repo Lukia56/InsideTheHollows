@@ -1,0 +1,1 @@
+draw_sprite_ext(spr_cart, 0, x, round(y + 1), image_xscale, image_yscale, angle, c_white, 1);

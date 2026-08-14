@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"text_writing",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"text_writing",
+  "parent":{
+    "name":"Text",
+    "path":"folders/スクリプト/Text.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

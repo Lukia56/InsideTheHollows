@@ -1,0 +1,9 @@
+target = noone;
+val_name = "";
+val_start = 0;
+val_end = 0;
+tween = TWEEN.QUAD;
+ease = EASE.IN;
+duration = 0;
+delay = 0;
+time = 0;

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_text_data_jp",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_text_data_jp",
+  "parent":{
+    "name":"Text",
+    "path":"folders/スクリプト/Text.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

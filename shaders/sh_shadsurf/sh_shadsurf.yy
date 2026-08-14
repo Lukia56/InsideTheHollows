@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"sh_shadsurf",
+  "name":"sh_shadsurf",
+  "parent":{
+    "name":"シェーダー",
+    "path":"folders/シェーダー.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

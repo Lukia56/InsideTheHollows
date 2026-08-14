@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"player_cp_init",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"player_cp_init",
+  "parent":{
+    "name":"スクリプト",
+    "path":"folders/スクリプト.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

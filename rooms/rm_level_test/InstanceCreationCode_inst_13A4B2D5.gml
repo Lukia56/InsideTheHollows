@@ -1,0 +1,10 @@
+cutscene_instance_set_var(cutscene, obj_player, "moveable_cutscene", false);
+cutscene_instance_set_var(cutscene, obj_player, "auto_anim_enable", false);
+cutscene_instance_set_var(cutscene, obj_player, "anim_stat", ANIM_STAT.RUN);
+cutscene_move(cutscene, obj_player, 2, 60);
+cutscene_instance_set_var(cutscene, obj_player, "anim_stat", ANIM_STAT.IDLE);
+cutscene_pause(cutscene, 30);
+cutscene_instance_set_var(cutscene, obj_player, "anim_stat", ANIM_STAT.RUN);
+cutscene_move(cutscene, obj_player, -2, 60);
+cutscene_instance_set_var(cutscene, obj_player, "moveable_cutscene", true);
+cutscene_instance_set_var(cutscene, obj_player, "auto_anim_enable", true);

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"key_get_vk",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"key_get_vk",
+  "parent":{
+    "name":"Key",
+    "path":"folders/スクリプト/Key.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

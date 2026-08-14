@@ -1,0 +1,1 @@
+fade_start(1, 0, 60, c_white);

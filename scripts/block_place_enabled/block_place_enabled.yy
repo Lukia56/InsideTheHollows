@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"block_place_enabled",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"block_place_enabled",
+  "parent":{
+    "name":"スクリプト",
+    "path":"folders/スクリプト.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

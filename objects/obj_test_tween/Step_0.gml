@@ -1,0 +1,1 @@
+if (keyboard_check_pressed(vk_space)) tween_stop(instance_id);

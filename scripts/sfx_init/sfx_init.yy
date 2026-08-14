@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"sfx_init",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"sfx_init",
+  "parent":{
+    "name":"SFX",
+    "path":"folders/スクリプト/SFX.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

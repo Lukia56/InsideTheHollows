@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"sh_blur_2_pass_gauss_lerp",
+  "name":"sh_blur_2_pass_gauss_lerp",
+  "parent":{
+    "name":"シェーダー",
+    "path":"folders/シェーダー.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

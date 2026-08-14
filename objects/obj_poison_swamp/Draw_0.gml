@@ -1,0 +1,45 @@
+var _left = bbox_left
+var _top = bbox_top
+var _app_scale = 1
+var _cam_x = camera.x
+var _cam_y = camera.y
+if (!surface_exists(water_surf))
+    water_surf = surface_create(sprite_width, (sprite_height + transparencyBufferHeight))
+surface_set_target(water_surf)
+
+	draw_clear_alpha(c_black, 0)
+	gpu_set_colorwriteenable(false, false, false, true)
+	draw_rectangle(0, transparencyBufferHeight, sprite_width, sprite_height, false)
+	gpu_set_colorwriteenable(true, true, true, false)
+	draw_surface_part_ext(application_surface, ((_left - _cam_x) * _app_scale), ((_top - _cam_y) * _app_scale), (sprite_width * _app_scale), (sprite_height * _app_scale), 0, transparencyBufferHeight, (1 / _app_scale), (1 / _app_scale), 16777215, 1)
+	gpu_set_colorwriteenable(true, true, true, false)
+	draw_set_alpha(transparency)
+	draw_line_color(0, transparencyBufferHeight, sprite_width, transparencyBufferHeight, c_white, c_white);
+	draw_set_color(c_water)
+	draw_rectangle_color(0, transparencyBufferHeight, sprite_width, (sprite_height + transparencyBufferHeight), c_water, c_water, c_waterdeep, c_waterdeep, false)
+	draw_set_color(c_white)
+	draw_set_alpha(1)
+	gpu_set_colorwriteenable(true, true, true, true)
+
+surface_reset_target()
+pixel_w = texture_get_texel_width(surface_get_texture(water_surf))
+pixel_h = texture_get_texel_height(surface_get_texture(water_surf))
+if (!surface_exists(resize_surf))
+    resize_surf = surface_create(sprite_width, (sprite_height + transparencyBufferHeight))
+surface_set_target(resize_surf)
+	draw_clear_alpha(c_white, 0)
+	shader_set(sh_wave)
+		shader_set_uniform_f(u_pixelh, pixel_h)
+		shader_set_uniform_f(u_pixelw, pixel_w)
+		shader_set_uniform_f(u_springcount, spring_count)
+		shader_set_uniform_f_array(u_springs, springs)
+		shader_set_uniform_f(u_time, (get_timer() * 0.000002))
+		draw_surface(water_surf, 0, 0)
+	shader_reset()
+	gpu_set_colorwriteenable(false, false, false, true)
+	//with (oFX_Splash)
+	    //draw_sprite(sprite_index, image_index, (x - _left), (y - _top + other.transparencyBufferHeight))
+	gpu_set_blendmode(bm_normal)
+	gpu_set_colorwriteenable(true, true, true, true)
+surface_reset_target()
+draw_surface(resize_surf, _left, (_top - transparencyBufferHeight))

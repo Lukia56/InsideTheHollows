@@ -1,0 +1,1 @@
+draw_sprite_ext(spr_dialogue_box, 0, 320 - xscale/2, 80 - yscale/2, xscale, yscale, 0, c_black, 0.5);

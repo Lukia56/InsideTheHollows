@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"sh_light",
+  "name":"sh_light",
+  "parent":{
+    "name":"シェーダー",
+    "path":"folders/シェーダー.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
